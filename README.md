@@ -21,11 +21,14 @@ ARTALE（MapleStory Worlds）專用的 Windows 小工具：幫你盯著技能欄
 - **線上更新**：設定頁按「檢查更新」→「下載並更新」，你的設定、圖示、範本都會保留。
 - **單機可用**：沒有網路也能正常使用，連線功能只在你開啟時才會用到網路。
 
-## 使用方式
+## 如何下載
 
-1. 到 [Releases](https://github.com/cc121707/SkillBarWatch/releases/latest) 下載 `SkillBarWatch_v…zip`。
-2. 解壓縮到任一資料夾（建議不要放在需要管理員權限的位置）。
-3. 執行 `SkillBarWatch.exe`，跟著程式內的「教學」操作即可。
+1. 點上方的 **[Releases（最新版）](https://github.com/cc121707/SkillBarWatch/releases/latest)**，進入最新版頁面。
+2. 往下捲到頁面最下方的 **Assets**，點 **`SkillBarWatch_vX.Y.Z_日期.zip`**（藍色檔名，約 76 MB）就會開始下載。
+3. 解壓縮到任一資料夾，執行 `SkillBarWatch.exe`，跟著程式內的「教學」操作即可。
+
+> ⚠️ Assets 裡另外有 **Source code (zip)**、**Source code (tar.gz)**，那是 GitHub 自動產生的，**不是程式，不要點**。
+> 已經在用的人不用重新下載：程式「設定」頁按「檢查更新」→「下載並更新」就會自動換成新版。
 
 > 第一次執行若出現 Windows SmartScreen：點「其他資訊」→「仍要執行」。程式沒有付費簽章，所以會跳這個提醒。
 > 開區網房間時，Windows 防火牆詢問請按「允許」。
